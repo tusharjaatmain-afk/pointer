@@ -1,1 +1,6 @@
-{ "site": "https://mtkraja.online/app" }
+{
+  "site": "https://mtkraja.online/app",
+  "seq": 1797997772,
+  "payload": "eyJzaXRlIjoiaHR0cHM6Ly9tdGtyYWphLm9ubGluZS9hcHAiLCJzZXEiOjE3OTc5OTc3NzJ9",
+  "sig": "MEUCIQDLZLGjvE75sC55jMTNHijq21RpeUfSO/cuafbx/8fAagIgZgGhAbFcS8SZkTyIKRRSryBHNq/mEPt+zutSYHPBSCY="
+}
